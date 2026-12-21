@@ -1,11 +1,11 @@
 {
  "format": "atd-bodies-index",
  "version": 1,
- "generated_at": "2026-12-20T09:01:35Z",
+ "generated_at": "2026-12-21T10:08:42Z",
  "source": {
   "name": "IAU Minor Planet Center",
   "site": "https://www.minorplanetcenter.net",
-  "retrieved": "2026-12-20T09:01:35Z",
+  "retrieved": "2026-12-21T10:08:42Z",
   "files": [
    {
     "set": "neo",
@@ -57,7 +57,7 @@
     "comet"
    ],
    "count": 64,
-   "bytes": 9382,
+   "bytes": 9380,
    "preload": true
   },
   {
@@ -80,8 +80,8 @@
    "kinds": [
     "asteroid"
    ],
-   "count": 42339,
-   "bytes": 4205444,
+   "count": 42385,
+   "bytes": 4209991,
    "preload": false
   },
   {
@@ -93,7 +93,7 @@
     "comet"
    ],
    "count": 963,
-   "bytes": 108788,
+   "bytes": 108722,
    "preload": false
   },
   {
@@ -104,8 +104,8 @@
    "kinds": [
     "asteroid"
    ],
-   "count": 10302,
-   "bytes": 1131962,
+   "count": 10334,
+   "bytes": 1135465,
    "preload": false
   },
   {
@@ -121,5 +121,5 @@
    "preload": false
   }
  ],
- "total": 79980
+ "total": 80058
 }
